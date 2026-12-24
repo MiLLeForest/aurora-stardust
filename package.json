@@ -1,0 +1,24 @@
+{
+  "name": "aurora-stardust",
+  "version": "1.0.0",
+  "description": "Aurora Stardust - an interactive 3D particle Christmas tree with a pure winter palette.",
+  "type": "module",
+  "license": "MIT",
+  "author": "MiLLeForest",
+  "homepage": "https://milleforest.github.io/aurora-stardust/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MiLLeForest/aurora-stardust.git"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5178",
+    "build": "vite build && node scripts/inline.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4178"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.5"
+  }
+}

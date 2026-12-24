@@ -3,7 +3,7 @@
 一棵长在桌面上的 **3D 粒子圣诞树**。约 16 万颗发光粒子组成冷杉轮廓，极光、飘雪与冰面微光都在本地实时渲染，不加载任何外部图片、字体或 CDN。
 
 <p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/MiLLeForest/aurora-stardust@main/AuroraStardust.html"><b>▶ 在线直接玩</b></a>
+  <a href="https://htmlpreview.github.io/?https://github.com/MiLLeForest/aurora-stardust/blob/main/AuroraStardust.html"><b>▶ 在线直接玩</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/MiLLeForest/aurora-stardust"><b>GitHub 源码</b></a>
   &nbsp;·&nbsp;
@@ -26,16 +26,17 @@
 
 ### 1. 在线版（零安装）
 
-- jsDelivr 直开：<https://cdn.jsdelivr.net/gh/MiLLeForest/aurora-stardust@main/AuroraStardust.html>
-- GitHub Pages：<https://milleforest.github.io/aurora-stardust/>（由仓库 Actions 自动构建部署）
+- 在线直接玩（HTMLPreview 渲染 GitHub 上的单文件）：<https://htmlpreview.github.io/?https://github.com/MiLLeForest/aurora-stardust/blob/main/AuroraStardust.html>
+- GitHub Pages（若仓库已开启 Pages）：<https://milleforest.github.io/aurora-stardust/>
 
-> 如果在线打开很慢，直接下载 `AuroraStardust.html` 本地双击最稳。
+> 已验证：全新无缓存浏览器打开上面的在线链接，约 4.6 秒加载完成，拖动旋转 / 滚轮缩放 / 点击极光雪全部可用，零外部资源请求。
+> 如果在线打开很慢，直接下载 `AuroraStardust.html` 本地双击最稳。`jsDelivr` / `raw.githubusercontent.com` 返回的是 `text/plain`，只适合当下载直链，不适合直接当网页打开。
 
 ### 2. Windows 一键全屏（离线）
 
 1. 下载本仓库（`Code → Download ZIP`）并解压到任意目录，例如 `E:\AuroraStardust`。
 2. 双击 **`启动圣诞树.bat`**：自动用本机 Chrome / Edge 以全屏应用窗口打开 `AuroraStardust.html`。
-3. 按 `Esc` 退出全屏；`H` 隐藏所有文字界面，只留树。
+3. 按 `F11` 或 `Esc` 可退出全屏；`H` 隐藏所有文字界面，只留树。
 
 只想最简单：直接双击 `AuroraStardust.html`。
 

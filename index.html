@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#030710" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23040b18'/%3E%3Cpath d='M32 8l5.5 16.5L54 30l-16.5 5.5L32 52l-5.5-16.5L10 30l16.5-5.5z' fill='%23bfeeff'/%3E%3Ccircle cx='32' cy='30' r='3.5' fill='%23fff3dc'/%3E%3C/svg%3E" />
+    <title>极夜星尘 · Aurora Stardust 3D 粒子圣诞树</title>
+    <meta
+      name="description"
+      content="极夜星尘：一棵会呼吸、会发光、可以拖动旋转的 3D 粒子圣诞树。MIT 开源，本地即可运行。"
+    />
+  </head>
+  <body>
+    <canvas id="scene" aria-label="3D 粒子圣诞树"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="ui ui-top">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span class="brand-text">AURORA STARDUST</span>
+      </div>
+      <nav class="top-actions">
+        <button id="btn-rotate" class="pill is-on" type="button" title="空格键：暂停 / 继续自转">
+          <span class="dot"></span>自动旋转
+        </button>
+        <a class="pill pill-ghost" href="https://github.com/MiLLeForest/aurora-stardust" target="_blank" rel="noreferrer">
+          GitHub · MIT
+        </a>
+        <button id="btn-hide" class="pill pill-ghost" type="button" title="H 键：隐藏 / 显示界面">隐藏界面</button>
+      </nav>
+    </header>
+
+    <section class="hero-copy ui">
+      <p class="eyebrow">2026 · WINTER SOLSTICE</p>
+      <h1>极夜星尘</h1>
+      <p class="sub">一棵长在桌面上的 3D 粒子圣诞树</p>
+    </section>
+
+    <footer class="ui ui-bottom">
+      <div class="hints">
+        <span><b>拖动</b>旋转视角</span>
+        <span id="hint-zoom"><b>滚轮</b>拉近拉远</span>
+        <span><b>轻点</b>放一场极光雪</span>
+      </div>
+      <p class="meta" id="meta-line">约 16 万粒子 · Three.js 实时渲染 · MIT 开源</p>
+    </footer>
+
+    <button id="peek" class="pill" type="button" title="H 键：恢复界面">显示界面</button>
+
+    <div id="veil" aria-hidden="true">
+      <div class="veil-inner">
+        <span>✦</span>
+        <p>正在落雪</p>
+      </div>
+    </div>
+
+    <div id="webgl-error" hidden>
+      <p>当前浏览器没有开启 WebGL2，无法显示粒子圣诞树。</p>
+      <p>请使用新版 Chrome / Edge，并开启硬件加速后刷新。</p>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
